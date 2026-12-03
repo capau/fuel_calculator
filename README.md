@@ -12,7 +12,7 @@ FlyWithLua script for X-Plane 12 that calculates how much fuel to uplift. Enter 
 
 ---
 
-![](fuel_calculator_screenshot.webp)
+![](Screenshot.png)
 
 ## Installation
 
