@@ -1,9 +1,9 @@
-> **Fork Notice:** This is a modified version of [NSBum/fuel_calculator](https://github.com/NSBum/fuel_calculator).
->
-> **Changes in this fork:**
-> - Added **Pounds (lb)** and **Kilograms (kg)** radio buttons with automatic input conversion.
-> - Replaced manual fuel density input with a **Fuel temperature (°C)** field that calculates Jet A / Jet A-1 density automatically (`0.804 - 0.00083 * (Temp_C - 15)`).
-> - Added a **Use OAT** button to pull outside air temperature directly from X-Plane 12.
+> **Fork Notice:** This is a modified version of [NSBum/fuel_calculator](https://github.com).
+
+# Fuel Calculator
+
+A FlyWithLua script for X-Plane 12 to calculate fuel uplift in kilograms or pounds with temperature-based density conversions. 
+
 
 
 # Fuel Calculator
